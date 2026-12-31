@@ -1,0 +1,604 @@
+{
+  "targets": [
+    {
+      "id": "hkoy-cells",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.path_cells",
+      "type": "LeanSF.HKOYEPositivity.PathCells",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Lemma 4.2, including all finite prefixes."
+    },
+    {
+      "id": "hkoy-block",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Block.specialize_eq",
+      "type": "LeanSF.HKOYEPositivity.BlockSpecialization",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Lemma 7.3 in the Laurent polynomial ring."
+    },
+    {
+      "id": "hkoy-criterion",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.blockExpansion_positive",
+      "type": "LeanSF.HKOYEPositivity.BlockCriterion",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Proposition 7.6, the general integer polynomial implication. Its application to the integral form is tracked separately."
+    },
+    {
+      "id": "hkoy-main",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.hkoy",
+      "type": "LeanSF.HKOYEPositivity.ElementaryPositivity",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Conjecture 1.1 and Theorem 1.2. All partitions, all positive k."
+    },
+    {
+      "id": "hkoy-independent",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.elementary_pathSum",
+      "type": "LeanSF.HKOYEPositivity.IndependentExpansion",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Theorem 1.4, independent parameters and the actual integral Macdonald polynomial. Cell bounds in hkoy-cells."
+    },
+    {
+      "id": "hkoy-positive-powers",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.through_nine",
+      "type": "LeanSF.HKOYEPositivity.ThroughNine",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Theorem 7.8. All pairs through degree nine. A single integer numerator for positive blocks and every positive specialization."
+    },
+    {
+      "id": "hkoy-sigma",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.sigma_spec",
+      "type": "LeanSF.HKOYEPositivity.ShiftedRows",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Lemma 5.2, sorted partition, last coordinate, adjacent bounds and permutation. The equality of F is tracked separately."
+    },
+    {
+      "id": "hkoy-arm",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.arm_lt_mul_leg",
+      "type": "LeanSF.HKOYEPositivity.ArmBound",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Lemma 5.3, strict arm bound, for any Young diagram."
+    },
+    {
+      "id": "hkoy-nine",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.PathCount.nine",
+      "type": "LeanSF.HKOYEPositivity.PathNine",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Remark 5.6, total over all pairs of partitions of nine."
+    },
+    {
+      "id": "hkoy-negative-path",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.sortedWitness_identity",
+      "type": "LeanSF.HKOYEPositivity.NegativePathNormalization",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Theorem 5.4, cancellation and polynomial specialization of the sorted path sum."
+    },
+    {
+      "id": "hkoy-marks",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.marked_coeff",
+      "type": "LeanSF.HKOYEPositivity.MarkedEnumeration",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Corollary 5.5, coefficient enumeration for the positive path sum."
+    },
+    {
+      "id": "hkoy-tables",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Certificate.table_expansion",
+      "type": "LeanSF.HKOYEPositivity.CertifiedTables",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Theorem 7.8, positive-block certificates for the full candidate table. Identification with J is separate."
+    },
+    {
+      "id": "hkoy-separation",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Certificate.Separation.impossible_fixedBlocks",
+      "type": "LeanSF.HKOYEPositivity.FixedObstructions",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Remark 7.10, fixed-leg impossibility for both candidate entries, even without exponent bounds."
+    },
+    {
+      "id": "hkoy-table-identity",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Certificate.candidate_eq_macdonaldJ",
+      "type": "LeanSF.HKOYEPositivity.TableIdentity",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Identification of the exact table with ordinary J over independent parameters."
+    },
+    {
+      "id": "hkoy-diagonal",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.BlockCase.diagonal",
+      "type": "LeanSF.HKOYEPositivity.DiagonalBlocks",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Proposition 7.7(a), arbitrary diagonal pair."
+    },
+    {
+      "id": "hkoy-column",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.BlockCase.column",
+      "type": "LeanSF.HKOYEPositivity.ColumnBlocks",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Proposition 7.7(b), arbitrary shape and single-column Schur function."
+    },
+    {
+      "id": "hkoy-row",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.BlockCase.row",
+      "type": "LeanSF.HKOYEPositivity.RowBlocks",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Proposition 7.7(c) for the entire single-row family."
+    },
+    {
+      "id": "hkoy-major",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.tableauHookQuotient_major",
+      "type": "LeanSF.HKOYEPositivity.TableauHookQuotient",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Principal specialization in the major-index convention."
+    },
+    {
+      "id": "hkoy-inverse",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.ASEP.Laws.rules",
+      "type": "LeanSF.HKOYEPositivity.InverseRules",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Lemma 3.2 deduced from all the Section 2 basis identities."
+    },
+    {
+      "id": "hkoy-asep",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.asep_laws",
+      "type": "LeanSF.HKOYEPositivity.QueueBasisLaws",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Proposition 2.3 and Lemma 2.6, word basis, all lengths."
+    },
+    {
+      "id": "hkoy-orbit",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.asep_sum",
+      "type": "LeanSF.HKOYEPositivity.QueueOrbit",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Sum of the queue polynomials over each orbit."
+    },
+    {
+      "id": "hkoy-stable",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.garsiaTesler",
+      "type": "LeanSF.HKOYEPositivity.StableSchur",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Stable tails with integral Laurent coefficients."
+    },
+    {
+      "id": "hkoy-hook",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.HaglundCase.hook",
+      "type": "LeanSF.HKOYEPositivity.PositiveHooks",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. The positive-power conjecture for hook Schur coordinates."
+    },
+    {
+      "id": "hkoy-two-columns",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.HaglundCase.two_columns",
+      "type": "LeanSF.HKOYEPositivity.PositiveTwoColumns",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. All Schur coordinates of shapes of width at most two."
+    },
+    {
+      "id": "hkoy-queue-example",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.MLQ.displaySet_eighty_four",
+      "type": "LeanSF.HKOYEPositivity.QueueCount",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Example 2.5 and the six-column illustration."
+    },
+    {
+      "id": "hkoy-wilson",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.wilson",
+      "type": "LeanSF.HKOYEPositivity.WilsonPositivity",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Corollary 1.3. Schur positivity via ordinary Kostka numbers."
+    },
+    {
+      "id": "hkoy-fh",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.normalizedF_modified",
+      "type": "LeanSF.HKOYEPositivity.ModifiedSpecialization",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Lemma 2.1. Plethystic formula for F."
+    },
+    {
+      "id": "hkoy-sort",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.normalizedF_shifted",
+      "type": "LeanSF.HKOYEPositivity.RearrangedSpecialization",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Lemma 5.1. Invariance under a rearrangement of the n+1 shifts."
+    },
+    {
+      "id": "hkoy-path-sum",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.normalizedF_paths",
+      "type": "LeanSF.HKOYEPositivity.NormalizedPaths",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Theorem 5.4. The positive path expansion of each actual F coefficient."
+    },
+    {
+      "id": "hkoy-path-count",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.normalizedF_marks",
+      "type": "LeanSF.HKOYEPositivity.NormalizedMarks",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Corollary 5.5. Coefficients of the unique polynomial witness."
+    },
+    {
+      "id": "hkoy-jack-count",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.jackHat_coeff",
+      "type": "LeanSF.HKOYEPositivity.JackCount",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Corollary 5.6. Actual limit counted by marked paths."
+    },
+    {
+      "id": "hkoy-jack-formula",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.jackHat_product",
+      "type": "LeanSF.HKOYEPositivity.JackProduct",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Corollary 5.6. Product of the number of choices at unused cells."
+    },
+    {
+      "id": "hkoy-jack-scale",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.jackHat_scale",
+      "type": "LeanSF.HKOYEPositivity.JackScale",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Negative-power limit as a scaled Jack polynomial."
+    },
+    {
+      "id": "hkoy-jack-parameter",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.jackJ_coeff",
+      "type": "LeanSF.HKOYEPositivity.JackParameter",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Remark 5.7. All real Jack parameters, including exceptional values."
+    },
+    {
+      "id": "hkoy-positive-quotient",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.haglund_quotient_through_nine",
+      "type": "LeanSF.HKOYEPositivity.HaglundQuotient",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Theorem 7.8 in quotient form at every positive power."
+    },
+    {
+      "id": "hkoy-positive-equivalence",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.haglund_iff",
+      "type": "LeanSF.HKOYEPositivity.HaglundEquivalence",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Equation (2), formulation in terms of the actual specialized integral form."
+    },
+    {
+      "id": "hkoy-monomial",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.monomialPolynomial_unique",
+      "type": "LeanSF.HKOYEPositivity.MonomialIntegrality",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Integral monomial coefficients of J, as a consequence of Theorem 1.4."
+    },
+    {
+      "id": "hkoy-multiplicity-one",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.HaglundCase.kostka_one",
+      "type": "LeanSF.HKOYEPositivity.MultiplicityOne",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Section 7. Either ordinary Kostka multiplicity one condition in every degree."
+    },
+    {
+      "id": "hkoy-block-first",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.BlockCase.kostka_one",
+      "type": "LeanSF.HKOYEPositivity.FirstBlocks",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Section 7. Block expansion for the first multiplicity condition."
+    },
+    {
+      "id": "hkoy-block-second",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.BlockCase.kostka_dual_one",
+      "type": "LeanSF.HKOYEPositivity.SecondBlocks",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Section 7. Block expansion for the second multiplicity condition."
+    },
+    {
+      "id": "hkoy-degrees",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Certificate.Statistics.residual_bidegree",
+      "type": "LeanSF.HKOYEPositivity.ResidualBidegree",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. The two degree constraints on the 193 rational residual sums."
+    },
+    {
+      "id": "hkoy-elementary-reduction",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.elementary_reduction",
+      "type": "LeanSF.HKOYEPositivity.Reduction",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Proposition 3.1 for the ASEP basis, after multiplication by the integral factor."
+    },
+    {
+      "id": "hkoy-cyclic",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.asep_cyclic",
+      "type": "LeanSF.HKOYEPositivity.CyclicStep",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Proposition 3.6 for actual ASEP coordinates over independent parameters."
+    },
+    {
+      "id": "hkoy-p-one",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.macdonaldPAt_one",
+      "type": "LeanSF.HKOYEPositivity.MonicAtOne",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Remark 4.5 at q equal to one."
+    },
+    {
+      "id": "hkoy-j-one",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.elementaryPolynomial_one",
+      "type": "LeanSF.HKOYEPositivity.IntegralAtOne",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Remark 4.5 in elementary coordinates."
+    },
+    {
+      "id": "hkoy-full-column",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.BlockCase.addColumn",
+      "type": "LeanSF.HKOYEPositivity.ColumnExtension",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Proposition 7.7(d). A common column of any admissible height."
+    },
+    {
+      "id": "hkoy-divisions",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Certificate.Statistics.all_initial_divisions",
+      "type": "LeanSF.HKOYEPositivity.InitialDivisions",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Earlier draft supplement. Theorem 7.8. Exact trial divisions on the 900 actual nonzero Schur coordinates."
+    },
+    {
+      "id": "hkoy-diagonal-ordinary",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.macdonaldPAt_diagonal",
+      "type": "LeanSF.HKOYEPositivity.DiagonalOrdinary",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 1. Ordinary Macdonald polynomials at equal parameters."
+    },
+    {
+      "id": "hkoy-hall-littlewood",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.macdonaldPAt_zero",
+      "type": "LeanSF.HKOYEPositivity.ZeroOrdinary",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 1. Hall–Littlewood specialization."
+    },
+    {
+      "id": "hkoy-stable-unique",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.garsiaTesler_unique_bounded",
+      "type": "LeanSF.HKOYEPositivity.UniqueStableEvaluation",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Theorem 2.2, degree bound and uniqueness."
+    },
+    {
+      "id": "hkoy-split",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Reduced.exists_split",
+      "type": "LeanSF.HKOYEPositivity.SplitExists",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 3. Existence of a legal split on a reduced balanced array."
+    },
+    {
+      "id": "hkoy-shift-criterion",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.normalizedF_eq_iff_shifted",
+      "type": "LeanSF.HKOYEPositivity.ShiftCriterion",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Lemma 5.1, both implications."
+    },
+    {
+      "id": "hkoy-row-criterion",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.row_gap_iff_arm_lt",
+      "type": "LeanSF.HKOYEPositivity.RowGapCriterion",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 5. The row gaps are equivalent to the arm inequalities."
+    },
+    {
+      "id": "hkoy-reflection",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.positiveElementary_reciprocal",
+      "type": "LeanSF.HKOYEPositivity.ReflectedCoefficients",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 6. Reflection across half the cell sum."
+    },
+    {
+      "id": "hkoy-above",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.positiveElementary_zero_above",
+      "type": "LeanSF.HKOYEPositivity.BeyondSpan",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 6. Vanishing beyond the reflection interval."
+    },
+    {
+      "id": "hkoy-unimodal",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.positiveElementary_unimodal",
+      "type": "LeanSF.HKOYEPositivity.FiniteUnimodality",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 6. Unimodality for every n at most eleven and k from one to five."
+    },
+    {
+      "id": "hkoy-centers",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.PathExamples.two_different_centers",
+      "type": "LeanSF.HKOYEPositivity.DifferentCenters",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 6. Distinct centers of two summands."
+    },
+    {
+      "id": "hkoy-chromatic",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.Chromatic.Question.implies_positive",
+      "type": "LeanSF.HKOYEPositivity.ChromaticImplication",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 6. Conditional implication from the requested chromatic expansion and graph positivity."
+    },
+    {
+      "id": "hkoy-signed",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.signedElementary_quotient",
+      "type": "LeanSF.HKOYEPositivity.SignedFormula",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 6. Signed formula for positive powers."
+    },
+    {
+      "id": "hkoy-signed-two",
+      "state": "PROVED",
+      "paper": "HKOYEPositivity",
+      "module": "Papers.HKOYEPositivity.Main",
+      "theorem": "LeanSF.HKOYEPositivity.signedElementary_two",
+      "type": "LeanSF.HKOYEPositivity.SignedTwo",
+      "check_file": "Verification/HKOYBaseline.lean",
+      "reference": "Section 6. Two-box example at positive powers."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this software by version and commit. Cite the mathematical manuscript separately."
+type: software
+title: "HKOY e-positivity in Lean"
+authors:
+  - name: "LeanSF contributors"
+version: "1.0.0"
+license: Apache-2.0
+abstract: >-
+  A Lean formalization of the Haglund–Kim–Oh–Yoo e-positivity theorem
+  for integral Macdonald polynomials. It includes a path formula,
+  marked coefficients, Jack limits, reciprocity and finite certificates
+  for unimodality. An earlier draft supplement treats positive powers.
+keywords:
+  - Lean
+  - Macdonald polynomials
+  - symmetric functions
+  - algebraic combinatorics
+references:
+  - type: unpublished
+    title: "A proof of the Haglund–Kim–Oh–Yoo e-positivity conjecture"
+    authors:
+      - family-names: "Qiu"
+        given-names: "Dun"
+      - family-names: "Wang"
+        given-names: "Weichen"
+    version: "5"

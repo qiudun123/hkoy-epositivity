@@ -1,0 +1,23 @@
+HKOY e-positivity in Lean
+Software distributed under the Apache License, Version 2.0.
+
+Mathematical work
+
+Dun Qiu and Weichen Wang are the authors of “A proof of the
+Haglund–Kim–Oh–Yoo e-positivity conjecture”, revision 5. The supplement
+records additional mathematics from an earlier draft. The distribution
+omits the manuscript and makes no licensing statement about it.
+
+Software and acknowledgments
+
+The LeanSF contributors provide the formalization, comparison statements,
+verification tools and documentation. OpenAI Codex assisted in developing
+the Lean proofs and verification tools.
+
+This distribution uses LeanSF and parts of Modified (q,t)-Kostka
+polynomials, Copyright 2026 Dun Qiu and contributors, Apache License 2.0.
+The latter project credits Feng Gu, Peter L. Guo, Dun Qiu and Minhao
+Zhang as authors of its own manuscript. Dun Qiu developed the LeanSF
+library with OpenAI Codex.
+
+Lake dependencies are installed separately. See docs/DEPENDENCIES.md.

@@ -1,0 +1,36 @@
+module
+
+public import SymmetricFunctions.ModifiedOneMinus
+public import SymmetricFunctions.ModifiedHooks
+public import SymmetricFunctions.MacdonaldParameterSwap
+public import SymmetricFunctions.MacdonaldSchurDual
+public import SymmetricFunctions.MacdonaldDualCauchy
+public import SymmetricFunctions.MacdonaldFullColumn
+public import SymmetricFunctions.MacdonaldIntegralHooks
+public import SymmetricFunctions.MacdonaldIntegralRow
+public import SymmetricFunctions.PrincipalDescentReversal
+public import SymmetricFunctions.OneLetterShift
+public import SymmetricFunctions.ModifiedOneOmega
+public import SymmetricFunctions.MacdonaldPairingEvaluation
+public import SymmetricFunctions.StableSchurTail
+public import SymmetricFunctions.DiagramNodeDensity
+public import SymmetricFunctions.DiagramTerminalCoordinates
+public import SymmetricFunctions.DiagramProductSeries
+public import SymmetricFunctions.DiagramPrimeReduction
+public import SymmetricFunctions.DiagramEvaluationDensity
+public import SymmetricFunctions.DiagramDenominators
+public import SymmetricFunctions.MacdonaldLaurentCoefficients
+public import SymmetricFunctions.DifferenceAlphabetBaseChange
+public import SymmetricFunctions.MacdonaldFullRow
+public import SymmetricFunctions.MacdonaldPrefixShapes
+public import SymmetricFunctions.MacdonaldPrefixUnique
+public import SymmetricFunctions.MacdonaldPrefixTensor
+public import SymmetricFunctions.MacdonaldCornerCut
+public import SymmetricFunctions.MacdonaldCornerHooks
+public import SymmetricFunctions.MacdonaldRectangleCoordinates
+public import SymmetricFunctions.MacdonaldRectangleRatio
+
+/-! # Modified Macdonald evaluation
+
+The virtual alphabet 1-u is specified on power sums. The product formula uses the star adjoint of the first elementary multiplication operator.
+-/
